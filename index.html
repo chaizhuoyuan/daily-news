@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>📰 每日新闻 · 2026-12-22</title>
+<title>📰 每日新闻 · 2026-12-23</title>
 <style>
 :root { --bg: #0d1117; --card: #161b22; --border: #30363d; --text: #e6edf3; --muted: #8b949e; --accent: #58a6ff; --hover: #1f2937; --up-color: #2ea043; --down-color: #f85149; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -80,10 +80,9 @@ body { font-family: -apple-system, 'SF Pro', 'Helvetica Neue', sans-serif; backg
 <body>
 <div class="header">
   <h1>📰 每日新闻速递</h1>
-  <div class="date">2026-12-22 · PDT 13:39 更新</div>
+  <div class="date">2026-12-23 · PDT 13:25 更新</div>
 </div>
 <div class="nav">
-  <a href="#cat-us-market" class="market-tab" onclick="document.getElementById('cat-us-market')?.scrollIntoView({behavior:'smooth',block:'start'})">📊 美股板块</a>
   <a href="#cat-a-market" class="market-tab" onclick="document.getElementById('cat-a-market')?.scrollIntoView({behavior:'smooth',block:'start'})">📊 A股板块</a>
   <a href="#cat-analysis" class="market-tab" onclick="document.getElementById('cat-analysis')?.scrollIntoView({behavior:'smooth',block:'start'})">🧠 AI分析</a>
   <a href="#cat-0" class="" onclick="document.getElementById('cat-0')?.scrollIntoView({behavior:'smooth',block:'start'})">🇺🇸 美国政治</a>
@@ -98,130 +97,46 @@ body { font-family: -apple-system, 'SF Pro', 'Helvetica Neue', sans-serif; backg
 </div>
 <div class="container">
 
-  <div class="category" id="cat-us-market">
-    <div class="category-title">📊 美股板块动态</div>
-    <div class="market-grid">
-      <div class="market-section">
-        <div class="market-subtitle">主要指数</div>
-        
-  <div class="market-card down">
-    <div class="mc-name">标普500 <span class="mc-symbol">SPY</span></div>
-    <div class="mc-price">$727.82</div>
-    <div class="mc-change">-0.50%</div>
-  </div>
-  <div class="market-card down">
-    <div class="mc-name">纳斯达克100 <span class="mc-symbol">QQQ</span></div>
-    <div class="mc-price">$667.69</div>
-    <div class="mc-change">-1.52%</div>
-  </div>
-  <div class="market-card down">
-    <div class="mc-name">道琼斯 <span class="mc-symbol">DIA</span></div>
-    <div class="mc-price">$497.00</div>
-    <div class="mc-change">-0.08%</div>
-  </div>
-      </div>
-      <div class="market-section">
-        <div class="market-subtitle">板块 ETF（按涨跌排序）</div>
-        <div class="sector-heatmap">
-          <div class="sector-block" style="background:rgba(46, 160, 67, 0.4046103079316492)">
-    <div class="sb-name">能源</div>
-    <div class="sb-change up">+1.53%</div>
-  </div><div class="sector-block" style="background:rgba(46, 160, 67, 0.28378972423499205)">
-    <div class="sb-name">通信</div>
-    <div class="sb-change up">+0.80%</div>
-  </div><div class="sector-block" style="background:rgba(46, 160, 67, 0.28083458282225165)">
-    <div class="sb-name">必需消费</div>
-    <div class="sb-change up">+0.79%</div>
-  </div><div class="sector-block" style="background:rgba(46, 160, 67, 0.2505170735199722)">
-    <div class="sb-name">房地产</div>
-    <div class="sb-change up">+0.60%</div>
-  </div><div class="sector-block" style="background:rgba(46, 160, 67, 0.24531548825557353)">
-    <div class="sb-name">公用事业</div>
-    <div class="sb-change up">+0.57%</div>
-  </div><div class="sector-block" style="background:rgba(46, 160, 67, 0.22127710254436023)">
-    <div class="sb-name">金融</div>
-    <div class="sb-change up">+0.43%</div>
-  </div><div class="sector-block" style="background:rgba(46, 160, 67, 0.21664415192590497)">
-    <div class="sb-name">消费</div>
-    <div class="sb-change up">+0.40%</div>
-  </div><div class="sector-block" style="background:rgba(46, 160, 67, 0.20241656054812582)">
-    <div class="sb-name">医疗</div>
-    <div class="sb-change up">+0.31%</div>
-  </div><div class="sector-block" style="background:rgba(46, 160, 67, 0.18582509730927307)">
-    <div class="sb-name">材料</div>
-    <div class="sb-change up">+0.21%</div>
-  </div><div class="sector-block" style="background:rgba(248, 81, 73, 0.19447849317528734)">
-    <div class="sb-name">工业</div>
-    <div class="sb-change down">-0.27%</div>
-  </div><div class="sector-block" style="background:rgba(248, 81, 73, 0.5750947214309285)">
-    <div class="sb-name">科技</div>
-    <div class="sb-change down">-2.55%</div>
-  </div><div class="sector-block" style="background:rgba(248, 81, 73, 0.5994615780409945)">
-    <div class="sb-name">创新科技</div>
-    <div class="sb-change down">-2.70%</div>
-  </div><div class="sector-block" style="background:rgba(248, 81, 73, 0.65)">
-    <div class="sb-name">半导体</div>
-    <div class="sb-change down">-5.12%</div>
-  </div>
-        </div>
-      </div>
-      
-      <div class="market-section">
-        <div class="market-subtitle">大宗商品</div>
-        
-  <div class="market-card down">
-    <div class="mc-name">黄金 <span class="mc-symbol">GLD</span></div>
-    <div class="mc-price">$329.36</div>
-    <div class="mc-change">-0.58%</div>
-  </div>
-  <div class="market-card up">
-    <div class="mc-name">原油 <span class="mc-symbol">USO</span></div>
-    <div class="mc-price">$142.76</div>
-    <div class="mc-change">+3.49%</div>
-  </div>
-      </div>
-    </div>
-  </div>
   <div class="category" id="cat-a-market">
     <div class="category-title">📊 A股板块动态</div>
     <div class="market-grid">
       <div class="market-section">
-        <div class="market-subtitle">主要指数 (20261222)</div>
+        <div class="market-subtitle">主要指数 (20261223)</div>
         
         <div class="market-card down">
           <div class="mc-name">上证指数</div>
-          <div class="mc-price">3603.06</div>
-          <div class="mc-change">-0.59%</div>
+          <div class="mc-price">3578.63</div>
+          <div class="mc-change">-0.68%</div>
         </div>
         <div class="market-card down">
           <div class="mc-name">深证成指</div>
-          <div class="mc-price">10621.37</div>
-          <div class="mc-change">-1.95%</div>
+          <div class="mc-price">10437.29</div>
+          <div class="mc-change">-1.73%</div>
         </div>
         <div class="market-card down">
           <div class="mc-name">创业板指</div>
-          <div class="mc-price">2284.84</div>
-          <div class="mc-change">-3.40%</div>
+          <div class="mc-price">2227.33</div>
+          <div class="mc-change">-2.52%</div>
         </div>
         <div class="market-card down">
           <div class="mc-name">上证50</div>
-          <div class="mc-price">2765.18</div>
-          <div class="mc-change">-0.04%</div>
+          <div class="mc-price">2764.63</div>
+          <div class="mc-change">-0.02%</div>
         </div>
         <div class="market-card down">
           <div class="mc-name">沪深300</div>
-          <div class="mc-price">3956.55</div>
-          <div class="mc-change">-0.78%</div>
+          <div class="mc-price">3929.45</div>
+          <div class="mc-change">-0.68%</div>
         </div>
         <div class="market-card down">
           <div class="mc-name">中证500</div>
-          <div class="mc-price">6485.18</div>
-          <div class="mc-change">-1.32%</div>
+          <div class="mc-price">6376.70</div>
+          <div class="mc-change">-1.67%</div>
         </div>
         <div class="market-card down">
           <div class="mc-name">国证2000</div>
-          <div class="mc-price">8182.88</div>
-          <div class="mc-change">-1.76%</div>
+          <div class="mc-price">7999.27</div>
+          <div class="mc-change">-2.24%</div>
         </div>
       </div>
       
@@ -232,52 +147,52 @@ body { font-family: -apple-system, 'SF Pro', 'Helvetica Neue', sans-serif; backg
           <div class="sector-row up">
             <span class="sr-rank">1</span>
             <span class="sr-name"></span>
-            <span class="sr-change">+14.71%</span>
+            <span class="sr-change">+8.53%</span>
           </div>
           <div class="sector-row up">
             <span class="sr-rank">2</span>
             <span class="sr-name"></span>
-            <span class="sr-change">+7.40%</span>
+            <span class="sr-change">+7.14%</span>
           </div>
           <div class="sector-row up">
             <span class="sr-rank">3</span>
             <span class="sr-name"></span>
-            <span class="sr-change">+3.85%</span>
+            <span class="sr-change">+6.87%</span>
           </div>
           <div class="sector-row up">
             <span class="sr-rank">4</span>
             <span class="sr-name"></span>
-            <span class="sr-change">+3.13%</span>
+            <span class="sr-change">+6.50%</span>
           </div>
           <div class="sector-row up">
             <span class="sr-rank">5</span>
             <span class="sr-name"></span>
-            <span class="sr-change">+3.05%</span>
+            <span class="sr-change">+4.38%</span>
           </div>
           <div class="sector-row up">
             <span class="sr-rank">6</span>
             <span class="sr-name"></span>
-            <span class="sr-change">+2.94%</span>
+            <span class="sr-change">+4.38%</span>
           </div>
           <div class="sector-row up">
             <span class="sr-rank">7</span>
             <span class="sr-name"></span>
-            <span class="sr-change">+2.92%</span>
+            <span class="sr-change">+4.27%</span>
           </div>
           <div class="sector-row up">
             <span class="sr-rank">8</span>
             <span class="sr-name"></span>
-            <span class="sr-change">+2.77%</span>
+            <span class="sr-change">+4.21%</span>
           </div>
           <div class="sector-row up">
             <span class="sr-rank">9</span>
             <span class="sr-name"></span>
-            <span class="sr-change">+2.59%</span>
+            <span class="sr-change">+3.67%</span>
           </div>
           <div class="sector-row up">
             <span class="sr-rank">10</span>
             <span class="sr-name"></span>
-            <span class="sr-change">+2.55%</span>
+            <span class="sr-change">+3.51%</span>
           </div>
         </div>
       </div>
@@ -289,52 +204,52 @@ body { font-family: -apple-system, 'SF Pro', 'Helvetica Neue', sans-serif; backg
           <div class="sector-row down">
             <span class="sr-rank">1</span>
             <span class="sr-name"></span>
-            <span class="sr-change">-9.04%</span>
+            <span class="sr-change">-7.65%</span>
           </div>
           <div class="sector-row down">
             <span class="sr-rank">2</span>
             <span class="sr-name"></span>
-            <span class="sr-change">-8.31%</span>
+            <span class="sr-change">-6.76%</span>
           </div>
           <div class="sector-row down">
             <span class="sr-rank">3</span>
             <span class="sr-name"></span>
-            <span class="sr-change">-7.75%</span>
+            <span class="sr-change">-6.74%</span>
           </div>
           <div class="sector-row down">
             <span class="sr-rank">4</span>
             <span class="sr-name"></span>
-            <span class="sr-change">-7.51%</span>
+            <span class="sr-change">-6.14%</span>
           </div>
           <div class="sector-row down">
             <span class="sr-rank">5</span>
             <span class="sr-name"></span>
-            <span class="sr-change">-7.51%</span>
+            <span class="sr-change">-5.52%</span>
           </div>
           <div class="sector-row down">
             <span class="sr-rank">6</span>
             <span class="sr-name"></span>
-            <span class="sr-change">-6.55%</span>
+            <span class="sr-change">-5.42%</span>
           </div>
           <div class="sector-row down">
             <span class="sr-rank">7</span>
             <span class="sr-name"></span>
-            <span class="sr-change">-6.38%</span>
+            <span class="sr-change">-5.33%</span>
           </div>
           <div class="sector-row down">
             <span class="sr-rank">8</span>
             <span class="sr-name"></span>
-            <span class="sr-change">-6.29%</span>
+            <span class="sr-change">-4.81%</span>
           </div>
           <div class="sector-row down">
             <span class="sr-rank">9</span>
             <span class="sr-name"></span>
-            <span class="sr-change">-6.28%</span>
+            <span class="sr-change">-4.81%</span>
           </div>
           <div class="sector-row down">
             <span class="sr-rank">10</span>
             <span class="sr-name"></span>
-            <span class="sr-change">-5.81%</span>
+            <span class="sr-change">-4.81%</span>
           </div>
         </div>
       </div>
@@ -403,120 +318,120 @@ body { font-family: -apple-system, 'SF Pro', 'Helvetica Neue', sans-serif; backg
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">1</span>
-        <span>监管机构和民主党人猛烈抨击特朗普将红十字会华盛顿总部出售给其基金会的计划</span>
+        <span>揭露爱泼斯坦故事的记者讨论爱泼斯坦档案透明度法案二</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation</div>
-        <div class="desc">Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it.</div>
+        <div class="orig-title">Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II</div>
+        <div class="desc">Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit further scrutiny.</div>
         <div class="meta">
-          <a href="https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 15:48</span>
+          <a href="https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 15:15</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">2</span>
-        <span>秘密出口管制办公室的停滞规则凸显美国人工智能芯片功能失调</span>
+        <span>特朗普和艾森科特标志着新的战争方式。并且，对假期旅行有何期待</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">Stalled rule at secretive export control office highlights U.S. AI chips dysfunction</div>
-        <div class="desc">Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief.</div>
+        <div class="orig-title">Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel</div>
+        <div class="desc">Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.</div>
         <div class="meta">
-          <a href="https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 13:30</span>
+          <a href="https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 12:14</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">3</span>
-        <span>第119届国会即将闭幕。而且，特朗普的目标是扩大联邦儿童保育计划</span>
+        <span>团体对特朗普将红十字会大楼出售给其基金会的计划表示担忧</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">119th Congress comes to a close. And, Trump aims to expand federal childcare program</div>
-        <div class="desc">The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families.</div>
+        <div class="orig-title">Groups raise concerns about Trump's plan to sell Red Cross building to his foundation</div>
+        <div class="desc">The General Services Administration has agreed to sell the Washington, D.C., Red Cross headquarters complex to the Trump Library Foundation, raising a number of potentially thorny legal questions.</div>
         <div class="meta">
-          <a href="https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 12:16</span>
+          <a href="https://www.npr.org/2026/12/23/nx-s1-6088918/groups-raise-concerns-about-trumps-plan-to-sell-red-cross-building-to-his-foundation" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 11:41</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">4</span>
-        <span>陪审团判定布法罗市场枪击案凶手犯有仇恨罪和谋杀罪</span>
+        <span>众议员里克·拉森谈民主党能否阻止特朗普出售红十字会总部的计划</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">Jury convicts shooter in Buffalo market killing of hate crimes, murder</div>
-        <div class="desc">A jury found Payton Gendron guilty of murder and hate crimes charges in connection with a 2022 mass shooting at a Buffalo, New York, supermarket in a predominantly Black part of the city.</div>
+        <div class="orig-title">Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ</div>
+        <div class="desc">Can Democrats stop the Trump administration from selling a prime piece of D.C. real estate to the president's library foundation? Leila Fadel asks Democratic Rep. Rick Larsen of Washington state.</div>
         <div class="meta">
-          <a href="https://www.npr.org/2026/12/22/nx-s1-6088126/jury-convicts-shooter-in-buffalo-market-killing-of-hate-crimes-murder" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 11:47</span>
+          <a href="https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 11:41</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">5</span>
-        <span>人工智能让 2026 年比科幻小说还要离奇。这就是为什么 2027 年可能会更加奇怪</span>
+        <span>特朗普颠覆了美国的教育。新的国会对此能做些什么呢？</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder</div>
-        <div class="desc">AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing was how normal</div>
+        <div class="orig-title">Trump upended education in America. What can a new Congress do about it?</div>
+        <div class="desc">Here's what has happened to federal education policy in the last two years and what a Democratic Congress can — and in some cases can't — do about it.</div>
         <div class="meta">
-          <a href="https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 11:00</span>
+          <a href="https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 10:00</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">6</span>
-        <span>即将卸任的国会的遗产？专家称，立法很少，权力不断减弱</span>
+        <span>参议院民主党人要求监管机构调查特朗普领导下的美国统计数据的完整性</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">The legacy of the outgoing Congress? Little legislation and waning power, experts say</div>
-        <div class="desc">Lawmakers returned home this week after a session that by many measures, fell short of the once lofty expectations that Republicans envisioned after securing unified control of Washington two years ag</div>
+        <div class="orig-title">Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump</div>
+        <div class="desc">Some Senate Democrats are asking the Government Accountability Office to review the integrity of U.S. jobs numbers, census data and other statistics after Trump officials cut staffing and surveys.</div>
         <div class="meta">
-          <a href="https://www.npr.org/2026/12/22/nx-s1-6069817/119th-congress-legacy" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 10:00</span>
+          <a href="https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 10:00</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">7</span>
-        <span>民主党今年大获全胜后，2028 年总统大选摇摆州可能会更大</span>
+        <span>特朗普改变了政府的监督办公室。道德团体敲响警钟</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">2028's presidential swing states could be larger after Democrats won big this year</div>
-        <div class="desc">There have been seven swing states for a few presidential elections. But now, Democratic midterm wins in traditionally red states have the parties rethinking 2028 with a potentially broader map.</div>
+        <div class="orig-title">Trump has transformed government's oversight offices. Ethics groups sound the alarm</div>
+        <div class="desc">Traditionally known as nonpartisan internal watchdogs, the offices of inspectors general have served as bulwarks against fraud and a refuge for whistleblowers within the federal government.</div>
         <div class="meta">
-          <a href="https://www.npr.org/2026/12/22/nx-s1-6058839/swing-state-2028-presidential-election" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 10:00</span>
+          <a href="https://www.npr.org/2026/12/23/g-s1-160778/trump-nominations-inspector-general" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 10:00</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">8</span>
-        <span>2 SpaceX 股票进入数百万特朗普儿童账户</span>
+        <span>众议员杰米·拉斯金 (Jamie Raskin) 谈论民主党阻止红十字会总部出售的计划</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">2 SpaceX shares arrive in millions of Trump Accounts for children</div>
-        <div class="desc">President Donald Trump made the announcement Monday in Mar-a-Lago. The rocket company SpaceX said it would donate one share to each account, and CEO Elon Musk said he'd match it with another.</div>
+        <div class="orig-title">Rep. Jamie Raskin talks about Democrats' plan to stop Red Cross headquarters sale</div>
+        <div class="desc">NPR's Juana Summers talks with Rep. Jamie Raskin, D-Md., about the Trump administration's agreement to sell the Red Cross headquarters to the president's library foundation.</div>
         <div class="meta">
-          <a href="https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 07:19</span>
+          <a href="https://www.npr.org/2026/12/22/nx-s1-6088834/rep-jamie-raskin-talks-about-democrats-plan-to-stop-red-cross-headquarters-sale" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-22 22:49</span>
         </div>
       </div>
     </div>
@@ -527,120 +442,120 @@ body { font-family: -apple-system, 'SF Pro', 'Helvetica Neue', sans-serif; backg
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">1</span>
-        <span>Moderna 今年在标准普尔 500 指数中处于领先地位。这是其个性化癌症疫苗的下一步。</span>
+        <span>零售商正在申请专利技术，可以使用您的数据来设定店内价格，并进一步在线化</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">Moderna is leading the S&amp;P 500 this year. Here's what next for its personalized cancer vaccine.</div>
-        <div class="desc">U.S. regulators are expected to decide whether to approve the experimental cancer vaccine by June of next year.</div>
+        <div class="orig-title">Retailers are patenting tech that could use your data to set in-store prices — and takes it further online</div>
+        <div class="desc">Online retailers have used digital cookies to follow shoppers from click to click for years. Now, retail chains are patenting ways to do the exact same thing physically in your local produce aisle.</div>
         <div class="meta">
-          <a href="https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 20:19</span>
+          <a href="https://www.marketwatch.com/story/retailers-are-patenting-tech-that-could-use-your-data-to-set-in-store-prices-and-takes-it-further-online-de179efa?mod=mw_rss_topstories" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 20:21</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">2</span>
-        <span>“随着年龄的增长，房子变得充满敌意”：我们花了 35,000 美元为我们的退休生活打造“永远”的安全之家</span>
+        <span>Meta 与这些不为人知的股票一起成为花旗 2027 年首选科技股的头条新闻</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">'The house feels hostile as we age': We spent $35,000 making our 'forever' home safe for our retirement</div>
-        <div class="desc">Our home of 30 years isn't meant for aging in place, but we can't afford to leave it.</div>
+        <div class="orig-title">Meta headlines Citi's list of top tech picks for 2027 —alongside these under-the-radar stocks</div>
+        <div class="desc">Carvana, Airbnb and a little-known manufacturing marketplace are among favored internet picks.</div>
         <div class="meta">
-          <a href="https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 19:32</span>
+          <a href="https://www.marketwatch.com/story/meta-headlines-citis-list-of-top-tech-picks-for-2027-alongside-these-under-the-radar-stocks-5a0ed194?mod=mw_rss_topstories" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 19:51</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">3</span>
-        <span>社会保障资金可能会比预期更快耗尽。以下是您每月的支票可能会被削减多少。</span>
+        <span>我的兄弟破产了。我父母正以折扣价卖给他价值 85 万美元的房子。我反对是自私吗？</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">Social Security could run out of money sooner than expected. Here's how much your monthly check could get cut.</div>
-        <div class="desc">Benefits would be cut by 25%, or more than $500 a month, new forecast shows</div>
+        <div class="orig-title">My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?</div>
+        <div class="desc">My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.</div>
         <div class="meta">
-          <a href="https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 19:13</span>
+          <a href="https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 19:16</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">4</span>
-        <span>3只被低估的股息股票，合并或分拆可以为投资者带来回报</span>
+        <span>我 35 年的朋友非常关心别人的抵押贷款和房屋。我应该结束这段友谊吗？</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">3 undervalued dividend stocks where mergers or spinoffs could pay off for investors</div>
-        <div class="desc">Thomas Browne of Gabelli tells MarketWatch he often finds value in companies going through transformations.</div>
+        <div class="orig-title">My friend of 35 years is obsessed with other people's mortgages and homes. Should I end the friendship?</div>
+        <div class="desc">We're both married, and over the decades we've raised children.</div>
         <div class="meta">
-          <a href="https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 18:21</span>
+          <a href="https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 19:00</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">5</span>
-        <span>《匹配法案》通过后，英伟达和其他芯片股纷纷下滑。中国的下一步行动是个大问题。</span>
+        <span>我的女儿 39 岁，收入 115,000 美元，免租居住，并有 30,000 美元用于退休。追赶还来得及吗？</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">Nvidia and other chip stocks slide after the Match Act passes. China's next move is the big question.</div>
-        <div class="desc">China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.</div>
+        <div class="orig-title">My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?</div>
+        <div class="desc">Her employer does not offer any retirement plan.</div>
         <div class="meta">
-          <a href="https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 18:10</span>
+          <a href="https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 19:00</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">6</span>
-        <span>“特朗普账户”可以教会孩子们什么投资知识</span>
+        <span>诈骗仍然是大生意：如何防止欺诈并在您的资产周围筑起围墙</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">What 'Trump accounts' can teach children about investing</div>
-        <div class="desc">Introducing investing during childhood gives young people a chance to start building wealth years before retirement planning typically begins.</div>
+        <div class="orig-title">Scams are still big business: How to prevent fraud and put a wall around your assets</div>
+        <div class="desc">Protect yourself — and your family members — and limit any damage.</div>
         <div class="meta">
-          <a href="https://www.marketwatch.com/story/what-trump-accounts-can-teach-children-about-investing-095cbbce?mod=mw_rss_topstories" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 18:05</span>
+          <a href="https://www.marketwatch.com/story/scams-are-still-big-business-how-to-prevent-fraud-and-put-a-wall-around-your-assets-c70cafbb?mod=mw_rss_topstories" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 18:47</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">7</span>
-        <span>“先买后付”可能会促使青少年超支。以下是如何准备它们。</span>
+        <span>“我不是沃伦·巴菲特”：我刚刚以 250 万美元的价格出售了一处房产。我该如何替代每年15万美元的租金收入？</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">Buy-now-pay-later may push teens to overspend. Here's how to prepare them.</div>
-        <div class="desc">Those pervasive consumer installment loans are a 'slippery slope' for young consumers</div>
+        <div class="orig-title">'I'm no Warren Buffett': I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?</div>
+        <div class="desc">I have no other income beyond Social Security, which I started receiving at 62.</div>
         <div class="meta">
-          <a href="https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 17:29</span>
+          <a href="https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 18:30</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">8</span>
-        <span>得益于 Medicare Advantage，Humana 的股价正在飙升。这是明年可以测试的内容。</span>
+        <span>分析师预测 2027 年 Anthropic 股价上涨 10%</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">Humana's stock is surging thanks to Medicare Advantage. Here's what could test it next year.</div>
-        <div class="desc">The health insurer's stock has soared 72% so far this year. Will 2027 be another banner year?</div>
+        <div class="orig-title">Anthropic's stock jumps 10% as analysts chart a path to more gains in 2027</div>
+        <div class="desc">Anthropic's fiery rally puts a $2 trillion market cap back into view.</div>
         <div class="meta">
-          <a href="https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 17:12</span>
+          <a href="https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 18:16</span>
         </div>
       </div>
     </div>
@@ -651,120 +566,120 @@ body { font-family: -apple-system, 'SF Pro', 'Helvetica Neue', sans-serif; backg
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">1</span>
-        <span>Dirty Wrap 是一系列 Linux 内核漏洞中的最新一个</span>
+        <span>特斯拉向私人客户交付第一辆 Cyber​​cab</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">Dirty Wrap is the latest in a string of Linux kernel vulnerabilities</div>
-        <div class="desc">The privilege escalation flaw dates back to December 2018.</div>
+        <div class="orig-title">Tesla delivers its first Cybercab to a private customer</div>
+        <div class="desc">The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle me</div>
         <div class="meta">
-          <a href="https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 20:30</span>
+          <a href="https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 19:27</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">2</span>
-        <span>SpaceX 首次将 Starship 及其助推器一起回收</span>
+        <span>有史以来最复杂的行星任务之一因其自身的复杂性而受到刺痛</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">SpaceX recovered Starship and its booster together for the first time</div>
-        <div class="desc">SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.</div>
+        <div class="orig-title">One of the most intricate planetary missions ever stung by its own complexity</div>
+        <div class="desc">BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.</div>
         <div class="meta">
-          <a href="https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 20:30</span>
+          <a href="https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 19:00</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">3</span>
-        <span>美国公布起诉书，揭露两名涉嫌关键的 ShinyHunters 黑客</span>
+        <span>在 Anthropic 内部，人工智能代理主导一切，而人类则试图迎头赶上</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">US unseals indictment unmasking two allegedly key ShinyHunters hackers</div>
-        <div class="desc">Accused ShinyHunters hackers face decades in prison if convicted.</div>
+        <div class="orig-title">Inside Anthropic, AI agents run the show and humans try to catch up</div>
+        <div class="desc">Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers em</div>
         <div class="meta">
-          <a href="https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 19:55</span>
+          <a href="https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 18:51</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">4</span>
-        <span>数学家挑战 OpenAI 展示其收益</span>
+        <span>Kobo Libra Color 是一款很棒的 Kindle 替代品，今天立减 30 美元</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">Mathematicians challenge OpenAI to show its receipts</div>
-        <div class="desc">OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - &quot;show your work,&quot; a basic step that any s</div>
+        <div class="orig-title">The Kobo Libra Colour is a great Kindle alternative that’s $30 off today</div>
+        <div class="desc">Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy.</div>
         <div class="meta">
-          <a href="https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 19:54</span>
+          <a href="https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 18:47</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">5</span>
-        <span>Xbox 服务在今天早上的中断后“恢复正常”</span>
+        <span>《皮克敏 4》是任天堂最好的 Switch 游戏之一，立减 20 美元</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">Xbox service is ‘back to normal’ after this morning’s outage</div>
-        <div class="desc">Xbox Live experienced a &quot;major&quot; outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with re</div>
+        <div class="orig-title">Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off</div>
+        <div class="desc">Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they're not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the bes</div>
         <div class="meta">
-          <a href="https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 19:33</span>
+          <a href="https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 18:42</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">6</span>
-        <span>真人版《塞尔达传说》发布首支预告片</span>
+        <span>“避免美国主义”：淹没在人工智能投诉中，英国法官建议更好的提示</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">Live-action Legend of Zelda gets first trailer</div>
-        <div class="desc">&quot;The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.&quot;</div>
+        <div class="orig-title">&quot;Avoid Americanisms&quot;: Drowning in AI complaints, UK judge suggests better prompts</div>
+        <div class="desc">Without good prompts, AI writes too many words too quickly.</div>
         <div class="meta">
-          <a href="https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 19:30</span>
+          <a href="https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 18:30</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">7</span>
-        <span>惊喜中的危险</span>
+        <span>Palo Alto Networks 收购 Terra Security 以应对人工智能安全威胁</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">The danger in Surprise</div>
-        <div class="desc">Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a state</div>
+        <div class="orig-title">Palo Alto Networks to acquire Terra Security to tackle AI security threats</div>
+        <div class="desc">Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.</div>
         <div class="meta">
-          <a href="https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 18:42</span>
+          <a href="https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 18:12</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">8</span>
-        <span>FTC 起诉 Roblox 涉嫌在儿童安全问题上误导家长</span>
+        <span>我测试了五款最新的 MacBook Neo 竞争对手——它们出奇的好</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">FTC sues Roblox for allegedly misleading parents about child safety</div>
-        <div class="desc">The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety feature</div>
+        <div class="orig-title">I tested five of the latest MacBook Neo competitors — they’re surprisingly good</div>
+        <div class="desc">Windows laptop makers have had most of the year to step up to the MacBook Neo, and the competition is finally here. And most of them are actually good! When the Neo landed in March, the Windows laptop</div>
         <div class="meta">
-          <a href="https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 18:17</span>
+          <a href="https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 18:02</span>
         </div>
       </div>
     </div>
@@ -775,120 +690,120 @@ body { font-family: -apple-system, 'SF Pro', 'Helvetica Neue', sans-serif; backg
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">1</span>
-        <span>加拿大血液服务网络安全漏洞迫使在线系统关闭</span>
+        <span>渥太华允许 BC开放式鲑鱼养殖场将持续到 2034 年</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">Canadian Blood Services cybersecurity breach forces shutdown of online system</div>
-        <div class="desc">Organization is urging donors to keep their appointments as clinics remain open</div>
+        <div class="orig-title">Ottawa allows B.C. open-net salmon farms to continue until 2034</div>
+        <div class="desc">New technologies could help keep ocean-based farms running without harm to wild salmon populations, government says</div>
         <div class="meta">
-          <a href="https://www.theglobeandmail.com/canada/article-canadian-blood-services-cybersecurity-breach/" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 19:46</span>
+          <a href="https://www.theglobeandmail.com/canada/british-columbia/article-ottawa-allows-bc-open-net-salmon-farms-to-continue/" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 18:45</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">2</span>
-        <span>保罗·马丁的财政遗产价值几何？每个加拿大人每年高达 870 美元</span>
+        <span>BC省最高法院驳回一级谋杀案的“微弱希望”假释</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">What is Paul Martin’s fiscal legacy worth? Up to $870 a year per Canadian</div>
-        <div class="desc">Late prime minister continues to save people money whenever they renew their mortgage or finance a business</div>
+        <div class="orig-title">B.C.’s top court rejects revival of ‘faint hope’ parole for first-degree murder</div>
+        <div class="desc">Major constitutional ruling overturns 2025 judgment from lower court that 25-year minimum violated Charter</div>
         <div class="meta">
-          <a href="https://www.theglobeandmail.com/investing/personal-finance/article-paul-martin-prime-minister-fiscal-legacy/" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 19:19</span>
+          <a href="https://www.theglobeandmail.com/canada/article-bc-court-of-appeal-rejects-faint-hope-parole-first-degree-murder/" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 17:54</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">3</span>
-        <span>圣诞节前夕安大略省部分地区将出现异常温暖的天气</span>
+        <span>马克·怀斯曼在国会换届前会见民主党人</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">Parts of Ontario to see unusually warm weather just before Christmas</div>
-        <div class="desc">Temperatures are expected to hit 13 C in Toronto on Christmas Eve</div>
+        <div class="orig-title">Mark Wiseman meets with Democrats ahead of changeover in Congress</div>
+        <div class="desc">Canada’s Ambassador to the U.S. held talks with chair-elect of House foreign affairs committee amid little progress on trade talks</div>
         <div class="meta">
-          <a href="https://www.theglobeandmail.com/canada/toronto/article-ontario-warm-weather-christmas/" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 18:22</span>
+          <a href="https://www.theglobeandmail.com/business/article-mark-wiseman-meets-with-democrats-ahead-of-changeover-in-congress/" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 17:30</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">4</span>
-        <span>2026 年影响最大的八项环球调查</span>
+        <span>报告称美国将加拿大军队排除在两次演习之外</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">Eight Globe investigations that made the biggest impact in 2026</div>
-        <div class="desc">A look at some of our most consequential stories of the year, and the changes that they helped to bring about</div>
+        <div class="orig-title">U.S. excludes Canadian military from two exercises, report says</div>
+        <div class="desc">Senior Canadian commander declined to specify what the exercises involved or when they were to take place and said Canadian officials are seeking clarification</div>
         <div class="meta">
-          <a href="https://www.theglobeandmail.com/canada/article-eight-globe-investigations-that-made-the-biggest-impact-in-2026/" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 12:00</span>
+          <a href="https://www.theglobeandmail.com/world/article-us-excludes-canadian-military-from-exercises/" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 17:27</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">5</span>
-        <span>魁北克省长希望更换该省车牌上的座右铭</span>
+        <span>加拿大外交人员住房在基辅大规模无人机和导弹袭击中被击中</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">Quebec Premier wants to replace motto on province’s licence plates</div>
-        <div class="desc">Plamondon would like to replace ‘Je me souviens’ – French for ‘I remember’ with ‘Maîtres chez nous’ – French for ‘Masters in our own home’</div>
+        <div class="orig-title">Building housing Canadian diplomatic staff hit during massive drone, missile strike on Kyiv</div>
+        <div class="desc">No Canadian staff were injured, but 17 people were killed across the city ahead of the Christmas ceasefire</div>
         <div class="meta">
-          <a href="https://www.theglobeandmail.com/canada/article-quebec-premier-wants-to-change-licence-plate-motto/" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 11:46</span>
+          <a href="https://www.theglobeandmail.com/canada/article-russian-drones-damage-canadian-diplomatic-building-in-kyiv/" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 16:29</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">6</span>
-        <span>冬季风暴在冰冷的大草原上行军，荷兰停电持续不断。</span>
+        <span>加拿大各地的冬季风暴威胁假期旅行</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">Winter storm on an icy march across the Prairies, power outages drag on in N.L.</div>
-        <div class="desc">Heavy and blowing snow was expected to continue through the day in some parts, disrupting pre-Christmas travel</div>
+        <div class="orig-title">Winter storms across Canada threaten holiday travel</div>
+        <div class="desc">Newfoundland is recovering from a blizzard, heavy rain is coming to much of the Maritimes, and much of Northern Ontario is under a winter storm warning</div>
         <div class="meta">
-          <a href="https://www.theglobeandmail.com/canada/article-winter-storm-alberta-saskatchewan-manitoba-newfoundland-and-labrador/" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 11:22</span>
+          <a href="https://www.theglobeandmail.com/canada/article-weather-winter-storms-holiday-travel/" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 11:19</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">7</span>
-        <span>早间更新：加拿大卫生部从 Grifols 报告中删除的内容</span>
+        <span>早间更新：安大略省文凭的完整性</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">Morning Update: What Health Canada redacted from Grifols reports</div>
-        <div class="desc">Also in today’s edition: OpenAI’s Canadian expansion and a father on the cusp of exoneration</div>
+        <div class="orig-title">Morning Update: Ontario’s diploma integrity</div>
+        <div class="desc">Also in today’s edition: the power of awe and our year-end news quiz</div>
         <div class="meta">
-          <a href="https://www.theglobeandmail.com/canada/article-morning-update-what-health-canada-redacted-from-grifols-reports/" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 11:01</span>
+          <a href="https://www.theglobeandmail.com/canada/article-morning-update-ontarios-diploma-integrity/" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 11:13</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">8</span>
-        <span>达林顿核反应堆停运进行维护</span>
+        <span>安大略省教育部长誓言在外资所有权曝光后追究私立学校的责任</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">Darlington nuclear reactor taken offline for maintenance</div>
-        <div class="desc">Ontario’s nuclear stations are generating less power amid large-scale refurbishments and increased outage days</div>
+        <div class="orig-title">Ontario Education Minister vows to hold private schools accountable after foreign-ownership revelations</div>
+        <div class="desc">Calandra under fire after Globe investigation finds schools are being sold to buyers in China and India</div>
         <div class="meta">
-          <a href="https://www.theglobeandmail.com/business/article-darlington-nuclear-reactor-taken-offline-for-maintenance/" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 11:00</span>
+          <a href="https://www.theglobeandmail.com/canada/article-ontario-education-minister-calandra-private-schools-foreign-ownership/" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 11:00</span>
         </div>
       </div>
     </div>
@@ -899,21 +814,111 @@ body { font-family: -apple-system, 'SF Pro', 'Helvetica Neue', sans-serif; backg
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">1</span>
-        <span>新的全套房酒店在里士满开业 - Richmond News</span>
+        <span>“会错过的”：最后一次通话时间为公元前 24 小时餐馆第一次也是最后一次关门 - CityNews 温哥华</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">New all-suite hotel opens in Richmond - Richmond News</div>
-        <div class="desc">New all-suite hotel opens in Richmond&amp;nbsp;&amp;nbsp;Richmond News</div>
+        <div class="orig-title">‘Going to miss it’: Last call at 24-hour B.C. eatery closing for first and final time - CityNews Vancouver</div>
+        <div class="desc">‘Going to miss it’: Last call at 24-hour B.C. eatery closing for first and final time&amp;nbsp;&amp;nbsp;CityNews Vancouver</div>
         <div class="meta">
-          <a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxPRXlRNGhPamo0b21OWldOdGJIMjU3UlVDMnVkd1NNSDFsQjRLQUVGRFM0R2ZXVmN1Y1Z5V0dySm1GRjQwcHBLXzB0ZENOSHFNeUR6WFBRa013dkVweGZkbHJhR3FYOFFLV2wwcWtzR25TLTlXSFRuZVUxbjlkemF1WUx5am9ESUhHWS1BcllGQzg1bjF5LW0xamFB?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 19:30</span>
+          <a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZXhPdWpoMnJlNktUTjdLNW5aUWJUZ2p5NWRoODM4eDJDelpEZ0JlNWVQRXpwZVRVbldkX1lhLWtkcHMtNHc1RmNCczNPMnJzUllEeWdkcENyenB5MTNLck9XZ0pIdkgyMHJKbkVuNThUdFhmMTYweG85WG8tbldJamJNNmpXT3hWYUp0SUVMeFByczdMRnBLcVJhR1BvTDN3VHpiWG9raUFSOThvVF9qallfVjhZb21aQ0dyUEpoVVM?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 14:19</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">2</span>
+        <span>BC 省最受欢迎的 No. 9 餐厅首次也是最后一次关门 - 加拿大雅虎新闻</span>
+        <span class="arrow">▶</span>
+      </div>
+      <div class="news-detail">
+        <div class="orig-title">B.C.’s beloved No. 9 Restaurant closing doors for first and final time - Yahoo News Canada</div>
+        <div class="desc">B.C.’s beloved No. 9 Restaurant closing doors for first and final time&amp;nbsp;&amp;nbsp;Yahoo News Canada</div>
+        <div class="meta">
+          <a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFByR243QWVwa2VUVVFnaklucTIwUnZPRVRIYTNNcnlIQ2U4c0lXMGMxbl9CNVdNdHpvaVZMcW9LWEhuLWcxVDNzeW5lbmp0UldsbXlmbXZJeTdpN1NJb29ORXNGeUFXUEZq?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 09:00</span>
+        </div>
+      </div>
+    </div>
+    <div class="news-item" onclick="toggle(this)">
+      <div class="news-title">
+        <span class="num">3</span>
+        <span>公元前总检察长对 Cowichan 限制索赔区私人出售给皇冠的提议表示不同意 - CBC</span>
+        <span class="arrow">▶</span>
+      </div>
+      <div class="news-detail">
+        <div class="orig-title">B.C. attorney general says no to Cowichan proposal limiting private sales in claim area to Crown - CBC</div>
+        <div class="desc">B.C. attorney general says no to Cowichan proposal limiting private sales in claim area to Crown&amp;nbsp;&amp;nbsp;CBC</div>
+        <div class="meta">
+          <a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX0E2SWlEUkNVUUtSMl9QYzExUEstSmx5cXJNdGtwYVF3a2dpVWwzQ0d0aHNWb0pNQlNTX29ZNTNCMUVYOHhuSUNxZi1pVFpUcmNBTlViUTQ0aXRWVzBTMGg3ZTM3ZVQwZGxDMWZvdG9rdFVocG9sbzFDTXRuSnJvZktlSTlJNHptcTQ2T0o3V0JYZXA5TUY1LUpCRTZDYmdXbHo2SVpyczJ4MlFVbEFKcm5Ca2poREhIUUJZ?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 03:37</span>
+        </div>
+      </div>
+    </div>
+    <div class="news-item" onclick="toggle(this)">
+      <div class="news-title">
+        <span class="num">4</span>
+        <span>公元前拒绝 Cowichan 限制索赔区私人出售给 Crown 的提议 - CFJC Today Kamloops</span>
+        <span class="arrow">▶</span>
+      </div>
+      <div class="news-detail">
+        <div class="orig-title">B.C. rejects Cowichan proposal to limit private sales in claim area to Crown - CFJC Today Kamloops</div>
+        <div class="desc">B.C. rejects Cowichan proposal to limit private sales in claim area to Crown&amp;nbsp;&amp;nbsp;CFJC Today Kamloops</div>
+        <div class="meta">
+          <a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxPaF96VklnRDN5TUtqVTlBUXpkRDBQanA2cnJmazJaaVRiVmJIbDlfYVZsZDQyLTlvbkEwSmRkb1RLVzNLNnEyYjMybklqZzUteEJ0YlJYZkpGWlZkQW9IV1Q4emFLLVFIUTdNVm9TbGdDLWhLUnNDQUtfZUpxWG1xNWNjN3ZqRXc0SXlDYk9kZG5fbDNXZDhkMnRsaTJDWFhMc3hoOGMxQWJTZ0JaRkN2NmhJbUpQdXc?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 01:55</span>
+        </div>
+      </div>
+    </div>
+    <div class="news-item" onclick="toggle(this)">
+      <div class="news-title">
+        <span class="num">5</span>
+        <span>总检察长拒绝考伊坎限制里士满向政府出售土地的主张每日蜂巢 |城市化 - 每日蜂巢</span>
+        <span class="arrow">▶</span>
+      </div>
+      <div class="news-detail">
+        <div class="orig-title">Attorney General rejects Cowichan push to limit Richmond land sales to government | Daily Hive | Urbanized - Daily Hive</div>
+        <div class="desc">Attorney General rejects Cowichan push to limit Richmond land sales to government | Daily Hive | Urbanized&amp;nbsp;&amp;nbsp;Daily Hive</div>
+        <div class="meta">
+          <a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxNMERhN2cxeElRdW45OE8wWUl1cXBfWm1DUlg5ZmU4c1hscjVjWXgwdXR4RzYtOGtUdXBDTW11WHN0NXFseExrTUVUS1NwUzI4a2gwNXdSRTdCQjAwLVJPLVhpTlBEeHJwLS1NZXFtWU95d1ZVZmd1VmUyUlpDdWkwWVdMRmpNazJKYXZfNjJCVUpCTFc3dmN6XzZ5aTlUYmItY0hWQmRjaGVMdHBBRTNOMURBVQ?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-22 23:50</span>
+        </div>
+      </div>
+    </div>
+    <div class="news-item" onclick="toggle(this)">
+      <div class="news-title">
+        <span class="num">6</span>
+        <span>一位食客不断购买陌生人的饮品，整个里士满餐厅都欢呼雀跃 - Noms 杂志</span>
+        <span class="arrow">▶</span>
+      </div>
+      <div class="news-detail">
+        <div class="orig-title">A Whole Richmond Restaurant Cheered as One Diner Kept Buying Strangers Shots - Noms Magazine</div>
+        <div class="desc">A Whole Richmond Restaurant Cheered as One Diner Kept Buying Strangers Shots&amp;nbsp;&amp;nbsp;Noms Magazine</div>
+        <div class="meta">
+          <a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFBCUjZYdlREOTNoRldlRTVIYU9vUk9DMzNQMlZjaXJLRkZHbkI5MFlHQVRUeGJsY0pZUThHLVZnbDNwSHN3Zm5fWFkwZmJ5cEVaVTA4d2c1VklaNGt5MWRzZlI1QVUzWmlzYTl3?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-22 23:50</span>
+        </div>
+      </div>
+    </div>
+    <div class="news-item" onclick="toggle(this)">
+      <div class="news-title">
+        <span class="num">7</span>
+        <span>新的全套房酒店在里士满 - 鲍威尔河峰开业</span>
+        <span class="arrow">▶</span>
+      </div>
+      <div class="news-detail">
+        <div class="orig-title">New all-suite hotel opens in Richmond - Powell River Peak</div>
+        <div class="desc">New all-suite hotel opens in Richmond&amp;nbsp;&amp;nbsp;Powell River Peak</div>
+        <div class="meta">
+          <a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxNY0VuWVdZT3p4RzB2U1VFUlJCWkljU1EtRWhaa1NCekoya1o0c2g2XzY2WWg0VUJkR2Z2aUtZQUZBN3NselRGNHpyVVc4SDZ5bDRPd3daLUNmeVloUWhwcGJaSG8tLXRCZUdWbVZEYlV4eGI2ZE1LdS1ZOGFHMGpKT3o1aWVoWU9tczJmdw?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-22 19:30</span>
+        </div>
+      </div>
+    </div>
+    <div class="news-item" onclick="toggle(this)">
+      <div class="news-title">
+        <span class="num">8</span>
         <span>列治文皇家骑警计划假期期间安全回家 - Richmond News</span>
         <span class="arrow">▶</span>
       </div>
@@ -926,66 +931,6 @@ body { font-family: -apple-system, 'SF Pro', 'Helvetica Neue', sans-serif; backg
         </div>
       </div>
     </div>
-    <div class="news-item" onclick="toggle(this)">
-      <div class="news-title">
-        <span class="num">3</span>
-        <span>Beloved 24/7 Richmond, BC，中餐馆开业近 30 年后关门 - CBC</span>
-        <span class="arrow">▶</span>
-      </div>
-      <div class="news-detail">
-        <div class="orig-title">Beloved 24/7 Richmond, B.C., Chinese restaurant closing after almost 30 years - CBC</div>
-        <div class="desc">Beloved 24/7 Richmond, B.C., Chinese restaurant closing after almost 30 years&amp;nbsp;&amp;nbsp;CBC</div>
-        <div class="meta">
-          <a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxOWllRa212ZFNRTUtQQl83QTl3ajlzTTR2VW5uMGpoVHlEelZJeUFaQUZqUVA4UGhWZXJuaTJEc1dOMG9fX2VxbzNSVWVtYUFRbXdadGcxRUd5b2ZPT2VBQzhiUzNGS1pucEl3YWlwV3UwYmN2M3M1OHdFVU8tdXFKTDRqa2FHV3RHWWdhaWx0Q29JTzB4?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 11:04</span>
-        </div>
-      </div>
-    </div>
-    <div class="news-item" onclick="toggle(this)">
-      <div class="news-title">
-        <span class="num">4</span>
-        <span>列治文议员主办毒品教育论坛 - Richmond News</span>
-        <span class="arrow">▶</span>
-      </div>
-      <div class="news-detail">
-        <div class="orig-title">Richmond MP hosts drug education forum - Richmond News</div>
-        <div class="desc">Richmond MP hosts drug education forum&amp;nbsp;&amp;nbsp;Richmond News</div>
-        <div class="meta">
-          <a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxPcTJsc19IT1hDelJMVlUtVWhaRzhfMTlvaTk5cThEa3lzaXBWNS00bGNqM1hreU9UZkNOekpLS2VWYUZVdWZub01xVlduVjZfUXhxZVpqLUE1cUlkazFKU2VjbHh1dGp6eGlaYVduX1ozWm5ZVWdDaWtDVXpoamdKWDlycDN3Z21VMFhod253UXJVNEhnRnc?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 00:30</span>
-        </div>
-      </div>
-    </div>
-    <div class="news-item" onclick="toggle(this)">
-      <div class="news-title">
-        <span class="num">5</span>
-        <span>考伊坎酋长表示，私人业主只能在上诉期间将房产出售给皇家 - CBC</span>
-        <span class="arrow">▶</span>
-      </div>
-      <div class="news-detail">
-        <div class="orig-title">Cowichan chiefs say private property owners should only be able to sell to Crown pending appeal - CBC</div>
-        <div class="desc">Cowichan chiefs say private property owners should only be able to sell to Crown pending appeal&amp;nbsp;&amp;nbsp;CBC</div>
-        <div class="meta">
-          <a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxNMXNTV2p6U0Nma3poM2ppSmQ5eHpHa0ZBWDVUTkVPbERqYUc1aHhwQVBRWmlaenRJMXZfLUtYRjRzdEI0OXJzbjhmNmhEMUxOaDVDWVhnRzB5aFE3N1BldWt1eEhnOUxUVldVX19uRFVCNmJpV2lEdG5Pc0l1NlVmNVY0cDlYazlGUno1TDRvVUNCcXd1?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-21 21:48</span>
-        </div>
-      </div>
-    </div>
-    <div class="news-item" onclick="toggle(this)">
-      <div class="news-title">
-        <span class="num">6</span>
-        <span>地势低洼的不列颠哥伦比亚省里士满将如何适应海平面上升 - CBC</span>
-        <span class="arrow">▶</span>
-      </div>
-      <div class="news-detail">
-        <div class="orig-title">How will low-lying Richmond, B.C., adjust to rising sea le - CBC</div>
-        <div class="desc">How will low-lying Richmond, B.C., adjust to rising sea le&amp;nbsp;&amp;nbsp;CBC</div>
-        <div class="meta">
-          <a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tUVllVzFpM0dHTmpnd1V6TDViOUlvTV92UDl3NUF2U19Lc0pWM0NoMnZ5MTFreXhUY1RiZlV1MVRhWmFiakxIYWxtenljemJjelg3ejA5V195QQ?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-21 21:29</span>
-        </div>
-      </div>
-    </div>
   </div>
   <div class="category" id="cat-5">
     <div class="category-title">🇨🇳 A股</div>
@@ -993,120 +938,120 @@ body { font-family: -apple-system, 'SF Pro', 'Helvetica Neue', sans-serif; backg
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">1</span>
-        <span>国际直线拉升 - 东方财富</span>
+        <span>股市必读：中际旭创新发布《H股公告（隔日披露报表）》 - 搜狐网</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">国际油价 直线拉升 - 东方财富</div>
-        <div class="desc">国际油价 直线拉升&amp;nbsp;&amp;nbsp;东方财富</div>
+        <div class="orig-title">股市必读：中际旭创新发布《H股公告（翌日披露报表）》 - 搜狐网</div>
+        <div class="desc">股市必读：中际旭创新发布《H股公告（翌日披露报表）》&amp;nbsp;&amp;nbsp;搜狐网</div>
         <div class="meta">
-          <a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TR1IxVWZaVEtKUTBNTG8tdUs4NTZvdDdhV09HbVVKd0JhX1FEcDdRZnFkTTV3VUpFenhGcWNIWnYxbHdUenVhdkxkWE5QWk5wUlZUbTZIelQ4MlJhR2xtSENpWQ?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 14:56</span>
+          <a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbXJjTTgwTHhXb04ybXJLck9JZ1Z4aXAwZWJOU1FqT21FSUNITERKS3d5R2RTdHpIcGtiUnRtU08yS1BpWWNxV3MzUjdyZ190MGxWcXkyRzFoUTdua3h3MVBNMFlzN1I4amF2c0xqVnlNUVI0d1RFSFRMYVp1U2I3WWdILVozUXd3?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 16:08</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">2</span>
-        <span>道恩股份(002838):山东道恩高分子材料股份有限公司2026年度向特定对象发行A股股票转型方案分析报告 - 中财网</span>
+        <span>山鹰国际(600567):公司股票存在可能因股价低于1元而终止上市的第六次风险提示公告 - 中财网</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">道恩股份(002838):山东道恩高分子材料股份有限公司2026年度向特定对象发行A股股票方案论证分析报告 - 中财网</div>
-        <div class="desc">道恩股份(002838):山东道恩高分子材料股份有限公司2026年度向特定对象发行A股股票方案论证分析报告&amp;nbsp;&amp;nbsp;中财网</div>
+        <div class="orig-title">山鹰国际(600567):公司股票存在可能因股价低于1元而终止上市的第六次风险提示公告 - 中财网</div>
+        <div class="desc">山鹰国际(600567):公司股票存在可能因股价低于1元而终止上市的第六次风险提示公告&amp;nbsp;&amp;nbsp;中财网</div>
         <div class="meta">
-          <a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jN1g2N3F6MGxaTTVkVVZGRGFZekMyRklHRXFHSkR6ZVNJQ3JXVmh2Nkk0bEdVZVFSY3BRdFBoWl9IR1dUQlVUNVRheHBLcE1hZUNJd3Nn?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 11:52</span>
+          <a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GN19nR3djckFNZUNDRFBaYVlYVlRjZDd4Q0I3V25TZ2dkb1ZocXFjRE9IYnRSaVZBQlJKUllfQTd0WkxvS19Mbmp0UzllTmM4dzJSZFZR?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 14:12</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">3</span>
-        <span>[异常波动]中交发展(000736):股票交易异常波动 - 中财网</span>
+        <span>重庆钢铁(601005):公司A股股票存在可能因股价低于1元被终止上市的首次风险提示公告 - 中财网</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">[异常波动]中交发展(000736):股票交易异常波动 - 中财网</div>
-        <div class="desc">[异常波动]中交发展(000736):股票交易异常波动&amp;nbsp;&amp;nbsp;中财网</div>
+        <div class="orig-title">重庆钢铁(601005):公司A股股票存在可能因股价低于1元被终止上市的首次风险提示公告 - 中财网</div>
+        <div class="desc">重庆钢铁(601005):公司A股股票存在可能因股价低于1元被终止上市的首次风险提示公告&amp;nbsp;&amp;nbsp;中财网</div>
         <div class="meta">
-          <a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTTTNfTEszUVNwOFY0TTdFc0MyNGt3OVYtNjVCTjF0bGllNXpHNTdMaHlCUUhBZVBwTDJ0TzBOXzdfUHdnWGp0RndMUnhqSkZaODRZVGNB?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 11:52</span>
+          <a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE81VHFjc3o4YTNxckVzR0tzbXVzdVpPekpmamRac0NzeU9aay1uOTdINEZCVS05V1BiUVpKa2hIUGVkSnQxTFlIaG9QN3RaZXJaR3dvMVVn?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 14:08</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">4</span>
-        <span>荣盛发展(002146):公司股票存在可能因股价低于面值被终止上市的第三风险次提示公告 - 中财网</span>
+        <span>中船防务(600685):中船防务关于本次向特定对象发行A股股票不存在直接或通过利益相关方向参与认购的投资者提供资助或补偿 - 中财网</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">荣盛发展(002146):公司股票存在可能因股价低于面值被终止上市的第三次风险提示公告 - 中财网</div>
-        <div class="desc">荣盛发展(002146):公司股票存在可能因股价低于面值被终止上市的第三次风险提示公告&amp;nbsp;&amp;nbsp;中财网</div>
+        <div class="orig-title">中船防务(600685):中船防务关于本次向特定对象发行A股股票不存在直接或通过利益相关方向参与认购的投资者提供财务资助或补偿 - 中财网</div>
+        <div class="desc">中船防务(600685):中船防务关于本次向特定对象发行A股股票不存在直接或通过利益相关方向参与认购的投资者提供财务资助或补偿&amp;nbsp;&amp;nbsp;中财网</div>
         <div class="meta">
-          <a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KNGRKMEx6d2lha0o5VjNfa041aWJ6enBtMzd5dThuanJDSUk0SFptWjZBYjl5a05oby05RHFyUXRnNVkxckZzRF9MVHdTdzRuRXg2aURn?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 11:52</span>
+          <a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0S0t0QkFBemdxcVNKQ3QzVDI0bk0xelJmMUx3WHc1bTF6aGQ5dGlobHNEVXhlbFh2QlRONkNzTldBRV96NWZkYlY5Q1ljODJMNmhVMUxB?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 14:03</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">5</span>
-        <span>神工股份：2026年度向特定对象发行A股股票获董事会授权调整发行价格_股市直击 - 证券之星</span>
+        <span>中船防务(600685):中船防务独立董事专题会议就公司2026年度向相关特定对象发行A股股票事项的审核意见 - 中财网</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">神工股份：2026年度向特定对象发行A股股票获董事会授权调整发行价格_股市直击 - 证券之星</div>
-        <div class="desc">神工股份：2026年度向特定对象发行A股股票获董事会授权调整发行价格_股市直击&amp;nbsp;&amp;nbsp;证券之星</div>
+        <div class="orig-title">中船防务(600685):中船防务独立董事专门会议关于公司2026年度向特定对象发行A股股票相关事项的审核意见 - 中财网</div>
+        <div class="desc">中船防务(600685):中船防务独立董事专门会议关于公司2026年度向特定对象发行A股股票相关事项的审核意见&amp;nbsp;&amp;nbsp;中财网</div>
         <div class="meta">
-          <a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rNzdxTkNSREVDSTl3Q1VzZmNlQzlWT2Jlbnh2VlRiX2pGX1h2V2FhWXpnV25fM1ZNNjEzSTk2TFltYmFwc2NrZWlNUHd1Mm55TnBPVmhobG5uYjFHa0VLUWVn?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 10:26</span>
+          <a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uTlhvOFdZWWlXaGhvcmVSYnhtMXg0ZHRBWVlEMTdzcFdjMVh6UnVkRFJtM3FjVnJlU245cTVBeENnTERTZ3h6TGpSNEdKZ0V2cW1jVUpn?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 14:03</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">6</span>
-        <span>A股收评：三大指数集体下跌，食品饮料板块涨幅居前，36个股涨停-证券之星 - 证券之星</span>
+        <span>埃斯顿(002747):公司2026年A股限制性股票激励计划限制性股票登记完成 - 中财网</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">A股收评：三大指数集体下跌，食品饮料板块涨幅居前，36股涨停-证券之星 - 证券之星</div>
-        <div class="desc">A股收评：三大指数集体下跌，食品饮料板块涨幅居前，36股涨停-证券之星&amp;nbsp;&amp;nbsp;证券之星</div>
+        <div class="orig-title">埃斯顿(002747):公司2026年A股限制性股票激励计划限制性股票授予登记完成 - 中财网</div>
+        <div class="desc">埃斯顿(002747):公司2026年A股限制性股票激励计划限制性股票授予登记完成&amp;nbsp;&amp;nbsp;中财网</div>
         <div class="meta">
-          <a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXQVd4WEdRSnhzc2NtbGtBTkllR09ZTmI4Vl9Vc1JKLUt6WTBSMHJFTnFvVHVLY0RIZk96Uko1WlAySnVJLVJmVFBWRTJDV2NXN1AtcnU5UzU0MW5Na1E?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 07:21</span>
+          <a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNZVJ2eW1CMmxuOUtaTXZTemVRdDdlOEVNSkVwN0lSYjdKeW93YkUwWTFha2F2X1JVcVBHTWZYNGtFdlcybEhoZ0VzbldXYVN3VVNOZDZ3?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 13:33</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">7</span>
-        <span>股市午报：A股超4200只个股下跌，三大指数集体收跌！半导体大跌 - 国际金融报</span>
+        <span>荣盛发展(002146):公司股票存在可能因股价低于面值被终止上市的第四次风险提示公告 - 中财网</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">股市午报：A股超4200只个股下跌，三大指数集体收跌！半导体大跌 - 国际金融报</div>
-        <div class="desc">股市午报：A股超4200只个股下跌，三大指数集体收跌！半导体大跌&amp;nbsp;&amp;nbsp;国际金融报</div>
+        <div class="orig-title">荣盛发展(002146):公司股票存在可能因股价低于面值被终止上市的第四次风险提示公告 - 中财网</div>
+        <div class="desc">荣盛发展(002146):公司股票存在可能因股价低于面值被终止上市的第四次风险提示公告&amp;nbsp;&amp;nbsp;中财网</div>
         <div class="meta">
-          <a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yYjFrN0VKN1VFN0pDM0Ruc0o5NUFRNFk1WGRpZVUxM1ZIOGthNTR1R1k0UTV0NlgwWjl5bE9UdEcyY2Vzc3dvNXFWMEpGUTNjSGI1WVhFb0dsRWhvTlhxd0ZIUQ?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 04:39</span>
+          <a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Jdk1ScUlfLUoxdXIyVjhseXA5YXJkTnVZUExJaUpkTjV2bUlqN244bEpZNFg3R3pUVzFFRUNiUTJXZ2NaMWFnZFcxajV3dHRqUkdYaGVB?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 13:25</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">8</span>
-        <span>中国股市利好来袭！摩根士丹利王滢：A股周期谷底大概率已过 - 新浪网</span>
+        <span>兴森科技(002436):2026年度向特定对象发行A股股票方案的转型分析报告（修订稿） - 中财网</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">中国股市利好来袭！摩根士丹利王滢：A股周期谷底大概率已过 - 新浪网</div>
-        <div class="desc">中国股市利好来袭！摩根士丹利王滢：A股周期谷底大概率已过&amp;nbsp;&amp;nbsp;新浪网</div>
+        <div class="orig-title">兴森科技(002436):2026年度向特定对象发行A股股票方案的论证分析报告（修订稿） - 中财网</div>
+        <div class="desc">兴森科技(002436):2026年度向特定对象发行A股股票方案的论证分析报告（修订稿）&amp;nbsp;&amp;nbsp;中财网</div>
         <div class="meta">
-          <a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxOTUhMR1owcnNqLUJLT0oxTGZEX1lvYnE5bnc3OGdyRkVhUkxoVmV6NTY0cGZXTk5oSXlEOHUxMS0wMTNyQzd1WGtKR1ZYVnNkeFBCbTMybmZrUzN3eXgtVUVWekYtTkN1YnFzRFZBSnY0UXlWeFRVQ3o2R2xva1dGaHVR?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 04:39</span>
+          <a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE93UGtxcFpvVzdzUFFRa1N6SmpoNkFZX0VzZmROTWFOZy1YYWFHRmtXZ3JQQmwxcW9STHdnTkJZbVBtUTJhcUk5ODMxNGRDRXBhOVZXYUp3?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 13:18</span>
         </div>
       </div>
     </div>
@@ -1117,120 +1062,120 @@ body { font-family: -apple-system, 'SF Pro', 'Helvetica Neue', sans-serif; backg
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">1</span>
-        <span>如果 2027 年出现市场崩盘，这是我遵循的沃伦·巴菲特建议</span>
+        <span>比特币 2026 年：战争和密码学威胁吓坏了投资者</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">If There's a Market Crash in 2027, Here's the Warren Buffett Advice I'm Following</div>
-        <div class="desc">It only takes a few good trading decisions to create investing success.</div>
+        <div class="orig-title">The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors</div>
+        <div class="desc">Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.</div>
         <div class="meta">
-          <a href="https://www.fool.com/investing/2026/12/22/if-theres-a-market-crash-in-2027-heres-the-warren-buffett-advice-im-following/?.tsrc=rss" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 20:20</span>
+          <a href="https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors?.tsrc=rss" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 20:01</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">2</span>
-        <span>由于更严格的芯片规则，美国股市将连续四天上涨 - Bloomberg.com</span>
+        <span>纳斯达克 100 指数：核心 PCE 通胀创三年新高，芯片股走弱 - FXEmpire</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules - Bloomberg.com</div>
-        <div class="desc">US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules&amp;nbsp;&amp;nbsp;Bloomberg.com</div>
+        <div class="orig-title">Nasdaq 100: Chip Stocks Weaken as Core PCE Inflation Hits Three-Year High - FXEmpire</div>
+        <div class="desc">Nasdaq 100: Chip Stocks Weaken as Core PCE Inflation Hits Three-Year High&amp;nbsp;&amp;nbsp;FXEmpire</div>
         <div class="meta">
-          <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxNYlV1VHdpeGF1ZWhxR2hvRUVpRG8zMTNDTWgxQlEyN2pBM0NxSDEzMFdSUnlzQkM1SjlzLXlkV3hiUmJUZW4welczR3NvTkVwVEFJV2thVFNaWEJSZ2dNMkR4LUVrY2tXcTZUakh6VmJNSG1SelZGdmctX2NDYlBIUklyUlhyZTlMSWVzZXpDOERGNjBpNlZqTl9IbnFfOG55dFlMVlpLaktQcm1PbWkwaE9R?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 20:08</span>
+          <a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQWk2S2t1TzBGQjVCQlUwY2ZKdDFFaVN0VENhbmEwU1BrcDJvcjQ3QUZQY2tkcW5GbFlpNU84cGRrM084LTJqb0p4ZTFKU1lLY0NPbUh0azNwUlZmZWtGcG1QdXlGLXBxVTREOXZ3VTU5QmhlT3VQSVFNZ2xiY1hTNW1OZ243T01YSS1PdEZMOV82djdMTHV5bjhpekYyZmR2T3U3czlseHhrUkF2UzZyYURnR3psMi1OTmVR?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 19:51</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">3</span>
-        <span>由于芯片限制令科技股承压，IonQ 登记现有持有人转售 345 万股股票后股价下跌 9%</span>
+        <span>您将如何确定 Take-Two 的利润率？</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">IonQ Sinks 9% After Registering 3.45 Million Shares for Resale by an Existing Holder as Chip Curbs Weigh on Tech Stocks</div>
-        <div class="desc">A filing that raises no money and creates no new shares still managed to rattle IonQ investors. Add a chip-policy selloff and a 60% monthly run, and the real question is who might be waiting to sell.</div>
+        <div class="orig-title">How Would You Fix Take-Two's Profit Margin?</div>
+        <div class="desc">Take-Two Interactive Software, the maker of Grand Theft Auto, brought in about $6.4 billion in revenue over the twelve months to September, yet the stock has lagged for years. Counting dividends, the </div>
         <div class="meta">
-          <a href="https://247wallst.com/investing/2026/12/22/ionq-sinks-9-after-registering-3-45-million-shares-for-resale-by-an-existing-holder-as-chip-curbs-weigh-on-tech-stocks/?.tsrc=rss" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 19:57</span>
+          <a href="https://www.trefis.com/stock/ttwo/articles/638018/take-two-loses-money-how-would-you-fix-it/2026-12-23?.tsrc=rss" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 19:48</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">4</span>
-        <span>十年前购买 1,000 美元迪尔公司的买家，即使在 2026 年利润下滑之后，仍比标准普尔 500 指数领先 3,000 美元</span>
+        <span>AOM ETF 在崩盘时能保护您的储蓄吗？</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">Buyers of $1,000 in Deere a Decade Ago Are More Than $3,000 Ahead of the S&amp;P 500, Even After Profit Slipped in 2026</div>
-        <div class="desc">Deere's profit fell, tariffs bit hard, and the farm cycle hit bottom, yet the stock still crushed the market over ten years. What did the company build while investors weren't looking, and what could </div>
+        <div class="orig-title">Does AOM ETF Protect Your Savings In A Crash?</div>
+        <div class="desc">This is for people who keep a large part of their savings in the iShares Core 40/60 Moderate Allocation ETF (AOM), which rose only about 1.4% over the past week. The S&amp;P 500 fund, which holds about 50</div>
         <div class="meta">
-          <a href="https://247wallst.com/investing/2026/12/22/buyers-of-1000-in-deere-a-decade-ago-are-more-than-3000-ahead-of-the-sp-500-even-after-profit-slipped-in-2026/?.tsrc=rss" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 19:37</span>
+          <a href="https://www.trefis.com/stock/aom/articles/638119/does-ishares-aom-etf-protect-your-savings-in-a-crash/2026-12-23?.tsrc=rss" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 19:40</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">5</span>
-        <span>当巨人队倒下时，RSP 会减少吗？</span>
+        <span>不要惊慌：2027 年可大力买入的股票</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">Does RSP Fall Less When The Giants Fall?</div>
-        <div class="desc">If you own a regular S&amp;P 500 index fund and worry that a few AI giants now steer too much of it, an equal-weight S&amp;P 500 fund looks like the obvious cushion. Since 2003, it has cushioned only one kind</div>
+        <div class="orig-title">Don’t Panic: Stocks to Buy Aggressively for 2027</div>
+        <div class="desc">Osaic’s Phil Blancato breaks down why the S&amp;P 500 could surge 10%–15% in 2027—and why he’s aggressively buying equities right now.</div>
         <div class="meta">
-          <a href="https://www.trefis.com/stock/rsp/articles/637513/does-rsp-fall-less-when-the-giants-fall/2026-12-22?.tsrc=rss" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 19:29</span>
+          <a href="https://finance.yahoo.com/video/don-t-panic-stocks-buy-193156904.html?.tsrc=rss" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 19:31</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">6</span>
-        <span>CoreWeave 的首席执行官对幻灯片有何评价？</span>
+        <span>现在对 Vertiv 股票来说什么最重要？</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">What Would CoreWeave's CEO Say About The Slide?</div>
-        <div class="desc">If you own CoreWeave, you've watched the stock lose more than a third of its value over the past three months, while the S&amp;P 500 slipped about 5%. That hurts more because the business itself keeps gro</div>
+        <div class="orig-title">What Matters Now For Vertiv Stock?</div>
+        <div class="desc">Vertiv stock fell 6.9% on Tuesday, December 22, a day the S&amp;P 500 slipped 0.4%. The earnings calendar and S&amp;P index releases from December 19 to December 22 showed nothing for the company, and it file</div>
         <div class="meta">
-          <a href="https://www.trefis.com/stock/crwv/articles/637570/what-would-coreweave-s-ceo-say-about-the-slide/2026-12-22?.tsrc=rss" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 19:07</span>
+          <a href="https://www.trefis.com/stock/vrt/articles/638076/what-matters-now-for-vertiv-stock/2026-12-23?.tsrc=rss" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 19:30</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">7</span>
-        <span>摩根大通下调标准普尔 500 指数目标，但表示这两只股票是 2027 年的首选</span>
+        <span>华尔街因英伟达股价上涨，但通胀数据引发谨慎情绪，交易波动 - 路透中文网</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">JPMorgan Cuts S&amp;P 500 Target, but Says These 2 Stocks Are Top Picks for 2027</div>
-        <div class="desc">Hindsight is 20/20, and it’s clear now that the runaway bull market of recent years is slowing down. The S&amp;P 500 index is down from its peak, and the Fed is turning hawkish; the FOMC this month initia</div>
+        <div class="orig-title">Wall St rises with Nvidia but trade choppy as inflation data spurs caution - Reuters</div>
+        <div class="desc">Wall St rises with Nvidia but trade choppy as inflation data spurs caution&amp;nbsp;&amp;nbsp;Reuters</div>
         <div class="meta">
-          <a href="https://finance.yahoo.com/markets/stocks/articles/jpmorgan-cuts-p-500-target-190446557.html?.tsrc=rss" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 19:04</span>
+          <a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 19:29</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">8</span>
-        <span>为什么 Anthropic 股票再次下跌</span>
+        <span>现在对于安飞士股票来说什么最重要？</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">Why Anthropic Stock Just Dropped Again</div>
-        <div class="desc">Congress passed tighter AI chip export controls.</div>
+        <div class="orig-title">What Matters Now For Avis Stock?</div>
+        <div class="desc">Avis Budget stock fell 6% on Tuesday, December 22, the session after its 8.8% jump, while the S&amp;P 500 slipped 0.4%. The earnings calendar and S&amp;P index releases showed nothing for the company from Dec</div>
         <div class="meta">
-          <a href="https://www.fool.com/investing/2026/12/22/why-anthropic-stock-just-dropped-again/?.tsrc=rss" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 19:04</span>
+          <a href="https://www.trefis.com/stock/car/articles/638078/what-matters-now-for-avis-stock/2026-12-23?.tsrc=rss" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 19:20</span>
         </div>
       </div>
     </div>
@@ -1241,120 +1186,120 @@ body { font-family: -apple-system, 'SF Pro', 'Helvetica Neue', sans-serif; backg
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">1</span>
-        <span>忘记金属丝：加拿大工程木材生产商称树木被繁文缛节覆盖</span>
+        <span>以下是本周 BNN 彭博市场电话会议的嘉宾</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">Forget tinsel: Canadian engineered wood producers say trees are covered in red tape</div>
-        <div class="desc">A key part of the plan is modernizing Canada’s embattled forestry sector by expanding production of higher-value forest products, including engineered wood materials like those made by Tolko.</div>
+        <div class="orig-title">Here’s who’s appearing on BNN Bloomberg Market Call this week</div>
+        <div class="desc">Here's a look at BNN Bloomberg's guest schedule.</div>
         <div class="meta">
-          <a href="https://www.bnnbloomberg.ca/business/economics/2026/12/22/forget-tinsel-canadian-engineered-wood-producers-say-trees-are-covered-in-red-tape/" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 23:57</span>
+          <a href="https://www.bnnbloomberg.ca/faq/2025/10/24/heres-whos-appearing-on-bnn-bloomberg-market-call/" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-24 00:11</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">2</span>
-        <span>由于加拿大和美国利率前景继续承压，加元仍低于 70 美分</span>
+        <span>华尔街在本周最后一个全日交易中走高</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">Loonie remains below 70¢ as Canada, U.S. interest rate outlooks continue to weigh</div>
-        <div class="desc">Lower Canadian borrowing costs relative to the U.S. are pushing down the value of the loonie.</div>
+        <div class="orig-title">Wall Street drifts higher in its last full day of trading this week</div>
+        <div class="desc">U.S. stocks are drifting higher Wednesday in their last full day of trading this holiday-shortened week.</div>
         <div class="meta">
-          <a href="https://www.bnnbloomberg.ca/markets/currencies/2026/12/22/loonie-remains-below-70-as-canada-us-interest-rate-outlooks-continue-to-weigh/" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 22:56</span>
+          <a href="https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/23/wall-street-drifts-higher-in-its-last-full-day-of-trading-this-week/" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-24 00:10</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">3</span>
-        <span>英伟达和其他芯片股的下跌威胁着华尔街的四连涨</span>
+        <span>俄罗斯无人机损坏乌克兰的加拿大建筑</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">Drops for Nvidia and other chip stocks threaten Wall Street’s 4-day winning streak</div>
-        <div class="desc">Tech stocks are falling on Tuesday, led by Nvidia and other big chip companies, and they’re threatening Wall Street’s longest winning streak since October.</div>
+        <div class="orig-title">Russian drone damages Canadian building in Ukraine</div>
+        <div class="desc">Prime Minister Mark Carney is condemning what he calls a “large-scale” attack on Ukraine after Russian missile and drone strikes killed 17 people and damaged a building housing Government of Canada ac</div>
         <div class="meta">
-          <a href="https://www.bnnbloomberg.ca/business/international/2026/12/22/drops-for-nvidia-and-other-chip-stocks-threaten-wall-streets-4-day-winning-streak/" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 22:38</span>
+          <a href="https://www.bnnbloomberg.ca/business/politics/2026/12/23/officials-respond-to-russian-drone-strikes-damaging-canadian-diplomatic-building-in-ukraine/" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 23:42</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">4</span>
-        <span>庞巴迪将飞机交付不足归咎于劳动力“中断”</span>
+        <span>怀斯曼在国会换届前会见民主党人</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">Bombardier blames labour ‘disruptions’ for jet delivery shortfall</div>
-        <div class="desc">Bombardier could be nearly a dozen planes short of its aircraft delivery target for the year, with the luxury plane maker citing “operational disruptions” during a showdown with its Montreal plant wor</div>
+        <div class="orig-title">Wiseman meets with Democrats ahead of changeover in Congress</div>
+        <div class="desc">Canada’s Ambassador to the United States met with House Democrats this week, ahead of the changeover in Congress to come next month.</div>
         <div class="meta">
-          <a href="https://www.bnnbloomberg.ca/business/company-news/2026/12/22/bombardier-cuts-2026-jet-delivery-target-due-to-labour-disruptions/" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 22:21</span>
+          <a href="https://www.bnnbloomberg.ca/business/politics/2026/12/23/wiseman-meets-with-democrats-ahead-of-changeover-in-congress/" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 23:31</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">5</span>
-        <span>事实文件：人工智能视频利用假加拿大工匠销售误导性产品</span>
+        <span>尽管油价下跌，加拿大央行仍对12月加息“达成明确共识”</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">Fact File: AI videos use fake Canadian artisans to sell misleading products</div>
-        <div class="desc">Shoppers looking for locally crafted Christmas gifts may have come across advertisements that show intriguing items from artisans who claim a Canadian connection.</div>
+        <div class="orig-title">'Clear consensus' for December rate hike despite falling gas prices: Bank of Canada</div>
+        <div class="desc">The Bank of Canada’s top decision-makers were resolute about their decision to deliver a second consecutive interest rate hike to close out 2026, even as falling global oil prices removed some inflati</div>
         <div class="meta">
-          <a href="https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/22/fact-file-ai-videos-use-fake-canadian-artisans-to-sell-misleading-products/" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 21:56</span>
+          <a href="https://www.bnnbloomberg.ca/business/economics/2026/12/23/clear-consensus-for-december-rate-hike-despite-falling-gas-prices-bank-of-canada/" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 22:54</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">6</span>
-        <span>黄仁勋承诺英伟达的改变将帮助其更好地跟踪芯片的去向</span>
+        <span>ChatGPT 制造商 OpenAI 计划在多伦多开设新办事处</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go</div>
-        <div class="desc">As Nvidia navigates a scandal surrounding China’s access to its technology, CEO Jensen Huang is vowing that changes at the company will help it keep better track of its valuable artificial intelligenc</div>
+        <div class="orig-title">ChatGPT-maker OpenAI plans to open a new office in Toronto</div>
+        <div class="desc">OpenAI, the tech giant behind ChatGPT, says it plans to open an office in Toronto as it looks to 'substantially' expand its team in Canada.</div>
         <div class="meta">
-          <a href="https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/22/jensen-huang-promises-changes-at-nvidia-will-help-it-keep-better-track-of-where-its-chips-go/" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 21:56</span>
+          <a href="https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/23/chatgpt-maker-openai-plans-to-open-a-new-office-in-toronto/" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 22:54</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">7</span>
-        <span>报告显示，统一销售税（HST）回扣规则仍然“过于狭窄”，无法促进大多伦多地区的新公寓销售</span>
+        <span>Canfor 将部分森林保有权出售给 Carrier Lumber</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">HST rebate rules remain ‘too narrow’ to boost new condo sales in GTA, report suggests</div>
-        <div class="desc">A “dearth in sales” in the GTA’s high-rise sector is “becoming a concern” for the future pipeline of high-rise developments even as the HST rebate program continues to offer a boost to the development</div>
+        <div class="orig-title">Canfor to sell a portion of forest tenure to Carrier Lumber</div>
+        <div class="desc">Canfor Corp. says it plans to sell a portion of its Prince George timber supply area forest tenure to Carrier Lumber Ltd. for $20 million.</div>
         <div class="meta">
-          <a href="https://www.bnnbloomberg.ca/business/real-estate/2026/12/22/hst-rebate-rules-remain-too-narrow-to-boost-new-condo-sales-in-gta-report-suggests/" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 21:09</span>
+          <a href="https://www.bnnbloomberg.ca/business/company-news/2026/12/23/canfor-to-sell-a-portion-of-forest-tenure-to-carrier-lumber/" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 22:50</span>
         </div>
       </div>
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">8</span>
-        <span>标准普尔/多伦多证券交易所综合指数上涨，美国股市早盘尾段下跌</span>
+        <span>10 月份经济反弹，但第四季度低于加拿大央行的预测</span>
         <span class="arrow">▶</span>
       </div>
       <div class="news-detail">
-        <div class="orig-title">S&amp;P/TSX composite index up, U.S. markets down in late morning trading</div>
-        <div class="desc">Toronto’s main stock index was trading in the green, while U.S. markets moved lower late Tuesday morning.</div>
+        <div class="orig-title">Economy rebounds in October but Q4 is tracking below Bank of Canada’s forecast</div>
+        <div class="desc">The Canadian economy bounced back in October but forecasters say signs that momentum was flagging to close out the year might put the Bank of Canada on the sidelines to start 2027.</div>
         <div class="meta">
-          <a href="https://www.bnnbloomberg.ca/markets/tsx/2026/12/22/sptsx-composite-index-up-us-markets-down-in-late-morning-trading/" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 20:43</span>
+          <a href="https://www.bnnbloomberg.ca/business/economics/2026/12/23/economy-rebounds-in-october-but-q4-is-tracking-below-bank-of-canadas-forecast/" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 21:30</span>
         </div>
       </div>
     </div>
@@ -1365,6 +1310,51 @@ body { font-family: -apple-system, 'SF Pro', 'Helvetica Neue', sans-serif; backg
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
         <span class="num">1</span>
+        <span>俄罗斯制裁后击剑将世界杯赛事移出欧盟国家 - 纽约时报中文网</span>
+        <span class="arrow">▶</span>
+      </div>
+      <div class="news-detail">
+        <div class="orig-title">Fencing relocates World Cup events away from EU nations after Russia sanctions - The New York Times</div>
+        <div class="desc">Fencing relocates World Cup events away from EU nations after Russia sanctions&amp;nbsp;&amp;nbsp;The New York Times</div>
+        <div class="meta">
+          <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxOV2hPM3dveXQyOGVydmx5QXFWamREeC0yX3IzVEhUWkRnNGpZSDRyekNrOE9HLVRna082ZXpnTURQRXl6UkZJdGsxWWhPMDlsZUhfRWoxS0dPV0dYaHRwU0pNbzN3LTZZaHRTTmR6LUI1V2xHbEI0NVZtTVRwSDAydTBnWWUwS21sai1MOF84ckZpS00?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 13:10</span>
+        </div>
+      </div>
+    </div>
+    <div class="news-item" onclick="toggle(this)">
+      <div class="news-title">
+        <span class="num">2</span>
+        <span>因俄罗斯制裁国际剑联将击剑世界杯赛事移至欧盟境外 - bsinews.id</span>
+        <span class="arrow">▶</span>
+      </div>
+      <div class="news-detail">
+        <div class="orig-title">FIE Moves Fencing World Cup Events Outside EU Over Russia Sanctions - bsinews.id</div>
+        <div class="desc">FIE Moves Fencing World Cup Events Outside EU Over Russia Sanctions&amp;nbsp;&amp;nbsp;bsinews.id</div>
+        <div class="meta">
+          <a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE82bV9SWDNZenR2Qk8wMW94TTBuMlVCT3d1aHlqS2kxbUZDOVlqVTczZnZ3RTVkUlJoeWZrZXI0bU1HTWtaVmdXMWctaWhqQ1REM3lzR05nSGxTZkVNalV3a2NFOA?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 12:25</span>
+        </div>
+      </div>
+    </div>
+    <div class="news-item" onclick="toggle(this)">
+      <div class="news-title">
+        <span class="num">3</span>
+        <span>国际剑联撤销巴黎花剑世界杯主办权|白俄罗斯|法国|欧盟|俄罗斯|击剑_新浪体育_新浪新闻 - 新浪财经</span>
+        <span class="arrow">▶</span>
+      </div>
+      <div class="news-detail">
+        <div class="orig-title">国际剑联撤销巴黎花剑世界杯主办权|白俄罗斯|法国|欧盟|俄罗斯|击剑_新浪体育_新浪新闻 - 新浪财经</div>
+        <div class="desc">国际剑联撤销巴黎花剑世界杯主办权|白俄罗斯|法国|欧盟|俄罗斯|击剑_新浪体育_新浪新闻&amp;nbsp;&amp;nbsp;新浪财经</div>
+        <div class="meta">
+          <a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE95OGc0eGJHdnNTWUVpT1hXME1LOTlHQl82NlVRV0tEZnRGWXdqUW9wNVB5VXNvS1hNSWJUSjlETW9wbC1FMWNGanZveHJuMlFpTU9tVVA0Tl9UazhSTFR6ZUtDa1pMV3JLVUFWMHJXWkVmTGRUOERlZlpfcmY?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
+          <span class="time">2026-12-23 09:56</span>
+        </div>
+      </div>
+    </div>
+    <div class="news-item" onclick="toggle(this)">
+      <div class="news-title">
+        <span class="num">4</span>
         <span>国际击剑联合会（FIE）取消合法主办权 - RFI</span>
         <span class="arrow">▶</span>
       </div>
@@ -1379,22 +1369,7 @@ body { font-family: -apple-system, 'SF Pro', 'Helvetica Neue', sans-serif; backg
     </div>
     <div class="news-item" onclick="toggle(this)">
       <div class="news-title">
-        <span class="num">2</span>
-        <span>2027年巴黎国际挑战赛：花剑世界杯取消 - Sortir à Paris</span>
-        <span class="arrow">▶</span>
-      </div>
-      <div class="news-detail">
-        <div class="orig-title">2027年巴黎国际挑战赛：花剑世界杯取消 - Sortir à Paris</div>
-        <div class="desc">2027年巴黎国际挑战赛：花剑世界杯取消&amp;nbsp;&amp;nbsp;Sortir à Paris</div>
-        <div class="meta">
-          <a href="https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUTFoaHRmTG00NjlOVG01T0RoNE5GMzc2UTc1UUFzckx0bnNiem9aWWZlZUFuUnVUNWVIOVl4dWJ3MFBCTzVWSXBDVVkxZFVPY2hUYlQ3aEhPdnd4SGR1dnhqcVk3N2hIbk9FNjNnbmdmTTlRbGdXUFZ5X3pfZG9fRm56dlVDNWQtV0JaOEtWRDFMaFd2czZDTFlEbFh5Y0F3UU9iRlFmYjZxQzBJNndyNnhCdFpTcEo1bGd2TVJ5QkFKQi1UUkktUWdULWt4Q1VUQ0NBWFRRMHRoNUUySTNSSWo1Zw?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 19:28</span>
-        </div>
-      </div>
-    </div>
-    <div class="news-item" onclick="toggle(this)">
-      <div class="news-title">
-        <span class="num">3</span>
+        <span class="num">5</span>
         <span>击剑世界杯因俄罗斯运动员离开巴黎前往第比利斯 - ClashReport</span>
         <span class="arrow">▶</span>
       </div>
@@ -1404,21 +1379,6 @@ body { font-family: -apple-system, 'SF Pro', 'Helvetica Neue', sans-serif; backg
         <div class="meta">
           <a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxQVlRnYU1pWmo4RTF3b1kxRkROQ0RLQ2Q3N1VFRlQwQ05wSEk3UFB4bF9VZXAzQzljZnVFdDlkMWVrUEpzNVYxemFic0tscnFmVlk4blRCZHBhVDFFdVJia3ozX1g0SW9xR0pmYXdTTkxtT0s5Tm1WeF9EOVlzUkFUMGF6WThIakRFR1AzQzF3S2VFSkVmWjBlN2ZpbDZHZmxCNHNFTUlLY0paR2V4c1FuODhOSDh4X3RUZnhFNHdBQQ?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
           <span class="time">2026-12-22 18:34</span>
-        </div>
-      </div>
-    </div>
-    <div class="news-item" onclick="toggle(this)">
-      <div class="news-title">
-        <span class="num">4</span>
-        <span>欧盟竞赛俄罗斯白体育锦标赛 示范击剑赛事易地举办 - 联合早报</span>
-        <span class="arrow">▶</span>
-      </div>
-      <div class="news-detail">
-        <div class="orig-title">欧盟成员国限制俄白运动员参赛 多项击剑赛事易地举办 - 联合早报</div>
-        <div class="desc">欧盟成员国限制俄白运动员参赛 多项击剑赛事易地举办&amp;nbsp;&amp;nbsp;联合早报</div>
-        <div class="meta">
-          <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE93NFd1SmVNRXA3U2d6em13V3RmLTZnVjZoa0FDM1lRcUVIeWN5dHRkNkNHMzR4RnEya2QxUi15MTNKVUIxZWkyTFRZTTZVQmxmTVdpQkxoaG1SakI5QUxLQ0R4Q1c0QjM5NU9Weg?oc=5" target="_blank" rel="noopener">阅读原文 →</a>
-          <span class="time">2026-12-22 15:01</span>
         </div>
       </div>
     </div>
